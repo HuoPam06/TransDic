@@ -4,7 +4,6 @@
 
 - Model: NLLB-200 1.3B, CTranslate2 int8 (~1,3 GB)
 - Chạy CPU thuần, không cần GPU, không gọi mạng sau khi cài
-- Tốc độ trên Ryzen 7 8845H: khoảng 1 câu/giây
 - Giao diện PySide6, một cửa sổ hai cột, chỉnh được cỡ chữ
 
 ## Bản đóng gói (dành cho người dùng)
