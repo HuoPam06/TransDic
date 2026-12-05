@@ -38,14 +38,14 @@ ngành thay vì để model dịch sai hoặc làm biến dạng chúng.
 
 | | |
 |---|---|
-| 🔒 **Offline 100%** | Toàn bộ quá trình dịch chạy trên máy. Không API, không telemetry. |
-| 🧩 **Bảo vệ code & dữ liệu** | Code trong backtick, fenced code, URL, email, đường dẫn, số, camelCase, snake_case, acronym được giữ nguyên. |
-| 📚 **Glossary hai chiều** | Khai báo một lần, dùng được cho cả Anh→Việt và Việt→Anh. Lọc theo lĩnh vực. |
-| 🧠 **NLLB-200 1.3B** | Model dịch đa ngữ chất lượng cao, chạy CPU với CTranslate2 int8. |
-| 📝 **Giữ bố cục** | Tách câu, giữ newline, bullet, thứ tự đoạn và khoảng trắng. |
-| 🛠 **Tự phục hồi** | Phát hiện mất token, bản dịch rỗng/lặp; tự thử lại với tham số khác. |
-| 🎛 **Cấu hình linh hoạt** | Beam size, repetition penalty, batch size, domain glossary… chỉnh trong `data/settings.json`. |
-| 🌗 **Giao diện PySide6** | Một cửa sổ hai cột, sáng/tối theo Windows, phím tắt đầy đủ. |
+| **Offline 100%** | Toàn bộ quá trình dịch chạy trên máy. Không API, không telemetry. |
+| **Bảo vệ code & dữ liệu** | Code trong backtick, fenced code, URL, email, đường dẫn, số, camelCase, snake_case, acronym được giữ nguyên. |
+| **Glossary hai chiều** | Khai báo một lần, dùng được cho cả Anh→Việt và Việt→Anh. Lọc theo lĩnh vực. |
+| **NLLB-200 1.3B** | Model dịch đa ngữ chất lượng cao, chạy CPU với CTranslate2 int8. |
+| **Giữ bố cục** | Tách câu, giữ newline, bullet, thứ tự đoạn và khoảng trắng. |
+| **Tự phục hồi** | Phát hiện mất token, bản dịch rỗng/lặp; tự thử lại với tham số khác. |
+| **Cấu hình linh hoạt** | Beam size, repetition penalty, batch size, domain glossary… chỉnh trong `data/settings.json`. |
+| **Giao diện PySide6** | Một cửa sổ hai cột, sáng/tối theo Windows, phím tắt đầy đủ. |
 
 ---
 
