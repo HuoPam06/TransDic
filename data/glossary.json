@@ -1,0 +1,27 @@
+{
+  "version": 5,
+  "terms": [
+    { "source": "acute myocardial infarction", "target": "nhồi máu cơ tim cấp", "note": "Tim mạch" },
+    { "source": "myocardial infarction", "target": "nhồi máu cơ tim", "note": "Tim mạch" },
+    { "source": "cardiac enzymes", "target": "men tim", "note": "Xét nghiệm" },
+    { "source": "coronary angiography", "target": "chụp mạch vành", "note": "Tim mạch" },
+    { "source": "electrocardiogram", "target": "điện tâm đồ", "note": "Tim mạch" },
+    { "source": "echocardiography", "target": "siêu âm tim", "note": "Tim mạch" },
+    { "source": "blood pressure", "target": "huyết áp", "note": "Sinh hiệu" },
+    { "source": "adverse event", "target": "biến cố bất lợi", "note": "Dược lâm sàng" },
+
+    { "source": "pull request", "target": "yêu cầu hợp nhất mã", "note": "CNTT" },
+
+    { "source": "force majeure", "target": "bất khả kháng", "note": "Pháp lý" },
+    { "source": "confidentiality", "target": "bảo mật thông tin", "note": "Pháp lý" },
+
+    { "source": "tolerance", "target": "dung sai cho phép", "note": "Cơ khí" },
+    { "source": "torque", "target": "mô-men xoắn", "note": "Cơ khí" },
+    { "source": "bearing", "target": "vòng bi", "note": "Cơ khí" },
+    { "source": "weld", "target": "mối hàn", "note": "Cơ khí" },
+    { "source": "bolt", "target": "bu lông", "note": "Cơ khí" },
+
+    { "source": "cash flow", "target": "dòng tiền", "note": "Tài chính" },
+    { "source": "equity", "target": "vốn chủ sở hữu", "note": "Tài chính" }
+  ]
+}

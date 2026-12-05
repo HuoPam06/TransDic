@@ -1,0 +1,22 @@
+{
+  "beam_size": 5,
+  "no_repeat_ngram_size": 3,
+  "repetition_penalty": 1.1,
+  "length_penalty": 1.0,
+  "max_decoding_length": null,
+  "max_decoding_length_factor": 2.5,
+  "max_decoding_length_cap": 512,
+  "min_decoding_length": 1,
+  "max_input_tokens": 480,
+  "max_input_chars": 800,
+  "batch_size": 16,
+  "use_glossary": true,
+  "enabled_domains": [
+    "CNPM",
+    "Agile",
+    "Thiết kế",
+    "Kiểm thử",
+    "Quy trình",
+    "Quản lý dự án"
+  ]
+}

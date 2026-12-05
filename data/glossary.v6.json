@@ -1,0 +1,61 @@
+{
+  "version": 6,
+  "terms": [
+    { "en": "software requirements specification", "vi": ["đặc tả yêu cầu phần mềm"], "note": "CNPM" },
+    { "en": "functional requirement", "vi": ["yêu cầu chức năng"], "note": "CNPM" },
+    { "en": "non-functional requirement", "vi": ["yêu cầu phi chức năng"], "note": "CNPM" },
+    { "en": "requirements elicitation", "vi": ["khai thác yêu cầu", "thu thập yêu cầu"], "note": "CNPM" },
+    { "en": "traceability matrix", "vi": ["ma trận truy vết"], "note": "CNPM" },
+    { "en": "acceptance criteria", "vi": ["tiêu chí chấp nhận"], "note": "CNPM" },
+    { "en": "stakeholder", "vi": ["các bên liên quan", "bên liên quan"], "note": "CNPM" },
+    { "en": "use case", "vi": ["use case", "ca sử dụng"], "note": "CNPM" },
+    { "en": "user story", "vi": ["user story", "câu chuyện người dùng"], "note": "CNPM" },
+    { "en": "software development life cycle", "vi": ["vòng đời phát triển phần mềm"], "note": "CNPM" },
+    { "en": "waterfall model", "vi": ["mô hình thác nước"], "note": "CNPM" },
+
+    { "en": "product backlog", "vi": ["product backlog"], "note": "Agile" },
+    { "en": "sprint backlog", "vi": ["sprint backlog"], "note": "Agile" },
+    { "en": "product owner", "vi": ["product owner"], "note": "Agile" },
+    { "en": "scrum master", "vi": ["scrum master"], "note": "Agile" },
+
+    { "en": "software architecture", "vi": ["kiến trúc phần mềm"], "note": "Thiết kế" },
+    { "en": "design pattern", "vi": ["mẫu thiết kế"], "note": "Thiết kế" },
+    { "en": "class diagram", "vi": ["sơ đồ lớp"], "note": "Thiết kế" },
+    { "en": "sequence diagram", "vi": ["sơ đồ tuần tự"], "note": "Thiết kế" },
+    { "en": "technical debt", "vi": ["nợ kỹ thuật"], "note": "Thiết kế" },
+
+    { "en": "unit test", "vi": ["kiểm thử đơn vị"], "note": "Kiểm thử" },
+    { "en": "integration testing", "vi": ["kiểm thử tích hợp"], "note": "Kiểm thử" },
+    { "en": "regression testing", "vi": ["kiểm thử hồi quy"], "note": "Kiểm thử" },
+    { "en": "test case", "vi": ["test case", "ca kiểm thử"], "note": "Kiểm thử" },
+    { "en": "quality assurance", "vi": ["đảm bảo chất lượng"], "note": "Kiểm thử" },
+
+    { "en": "version control", "vi": ["quản lý phiên bản"], "note": "Quy trình" },
+    { "en": "pull request", "vi": ["pull request"], "note": "Quy trình" },
+    { "en": "continuous integration", "vi": ["tích hợp liên tục"], "note": "Quy trình" },
+    { "en": "code review", "vi": ["code review", "đánh giá mã nguồn"], "note": "Quy trình" },
+    { "en": "refactoring", "vi": ["tái cấu trúc mã", "refactor"], "note": "Quy trình" },
+    { "en": "software maintenance", "vi": ["bảo trì phần mềm"], "note": "Quy trình" },
+
+    { "en": "risk management", "vi": ["quản lý rủi ro"], "note": "Quản lý dự án" },
+    { "en": "project management", "vi": ["quản lý dự án"], "note": "Quản lý dự án" },
+
+    { "en": "acute myocardial infarction", "vi": ["nhồi máu cơ tim cấp"], "note": "Tim mạch" },
+    { "en": "myocardial infarction", "vi": ["nhồi máu cơ tim"], "note": "Tim mạch" },
+    { "en": "cardiac enzymes", "vi": ["men tim"], "note": "Xét nghiệm" },
+    { "en": "coronary angiography", "vi": ["chụp mạch vành"], "note": "Tim mạch" },
+    { "en": "electrocardiogram", "vi": ["điện tâm đồ"], "note": "Tim mạch" },
+    { "en": "echocardiography", "vi": ["siêu âm tim"], "note": "Tim mạch" },
+    { "en": "blood pressure", "vi": ["huyết áp", "áp huyết"], "note": "Sinh hiệu" },
+    { "en": "adverse event", "vi": ["biến cố bất lợi"], "note": "Dược lâm sàng" },
+    { "en": "force majeure", "vi": ["bất khả kháng"], "note": "Pháp lý" },
+    { "en": "confidentiality", "vi": ["bảo mật thông tin"], "note": "Pháp lý" },
+    { "en": "tolerance", "vi": ["dung sai"], "note": "Cơ khí" },
+    { "en": "torque", "vi": ["mô-men xoắn"], "note": "Cơ khí" },
+    { "en": "bearing", "vi": ["vòng bi"], "note": "Cơ khí" },
+    { "en": "weld", "vi": ["mối hàn"], "note": "Cơ khí" },
+    { "en": "bolt", "vi": ["bu lông"], "note": "Cơ khí" },
+    { "en": "cash flow", "vi": ["dòng tiền"], "note": "Tài chính" },
+    { "en": "equity", "vi": ["vốn chủ sở hữu"], "note": "Tài chính" }
+  ]
+}

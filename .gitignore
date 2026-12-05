@@ -1,0 +1,14 @@
+models/
+build/
+dist/
+__pycache__/
+*.pyc
+*.spec.bak
+selftest.log
+tests/shots/
+*.local.json
+eval/out/
+.venv/
+venv/
+.pytest_cache/
+*.zip
