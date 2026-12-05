@@ -53,6 +53,9 @@ foreach ($name in $modelDirs) {
 }
 Copy-Item (Join-Path $root "data\glossary.v6.json") -Destination (Join-Path $distDir "data") -Force
 Copy-Item (Join-Path $root "data\settings.json") -Destination (Join-Path $distDir "data") -Force
+New-Item -ItemType Directory -Force -Path (Join-Path $distDir "assets") | Out-Null
+Copy-Item (Join-Path $root "assets\icon.png") -Destination (Join-Path $distDir "assets") -Force
+Copy-Item (Join-Path $root "assets\screenshot.png") -Destination (Join-Path $distDir "assets") -Force
 Copy-Item (Join-Path $root "README.md") -Destination $distDir -Force
 
 Step "Tu kiem tra ban dong goi"

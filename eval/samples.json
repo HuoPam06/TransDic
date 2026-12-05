@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "description": "Mẫu đánh giá dịch SWE202c (FPT University). Điền 'reference' sau nếu muốn so sánh bằng mắt.",
+  "description": "Mẫu đánh giá dịch Anh-Việt cho tài liệu kỹ thuật phần mềm. Điền 'reference' nếu muốn so sánh bằng mắt.",
   "en_vi": [
     { "id": "en-01", "source": "The product owner reviews the sprint backlog before each sprint planning meeting.", "reference": "" },
     { "id": "en-02", "source": "A functional requirement describes what the system must do.", "reference": "" },
